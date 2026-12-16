@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h2>Student Information Table</h2>
+
+    <table border="2">
+        <caption>Student Records</caption>
+        <thead>
+            <tr>
+                <th colspan="5">Student Details</th>
+            </tr>
+            <tr>
+                <th>ID</th>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Program</th>
+                <th>Group</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Urika Nepal</td>
+                <td>urika@gmail.com</td>
+                <td>CSIT</td>
+                <td rowspan="2">Group A</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Sayami Rai</td>
+                <td>sayami@gmail.com</td>
+                <td>BCA</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Prashuna Shrestha</td>
+                <td>prashuna@gmail.com</td>
+                <td>CSIT</td>
+                <td>Group B</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Angela Nepal</td>
+                <td>angela@gmail.com</td>
+                <td>BIM</td>
+                <td>Group C</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Sanskriti Khanal</td>
+                <td>sanskriti@gmail.com</td>
+                <td>BCA</td>
+                <td>Group D</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Welcome to the Student Registration Form</p>
+    </header>
+
+    <nav>
+        <a href="#students">Student Records</a> |
+        <a href="#registration">Registration Form</a>
+    </nav>
+
+    <main>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="fullname"
+                       placeholder="Enter your full name"
+                       minlength="4" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter 10 digit number"
+                       pattern="[0-9]{10}" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob"
+                       max="2026-12-30" required>
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" id="male" name="gender"
+                       value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender"
+                       value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">Select Program</option>
+                    <option value="CSIT">BSc CSIT</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BIM">BIM</option>
+                </select>
+                <br><br>
+
+                <label>Interests:</label>
+
+                <input type="checkbox" id="coding"
+                       name="interests[]" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports"
+                       name="interests[]" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="reading"
+                       name="interests[]" value="Reading">
+                <label for="reading">Reading</label>
+                <br><br>
+
+                <label for="address">Address:</label>
+                <br>
+
+                <textarea id="address" name="address"
+                          rows="4" cols="30"
+                          placeholder="Enter your address"
+                          minlength="4" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+        <article>
+            <h2>About Student Registration</h2>
+            <p>
+                Student registration allows students to provide
+                their personal information.
+            </p>
+        </article>
+
+        <aside>
+            <h3>Important Information</h3>
+            <p>Please provide correct details.</p>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; 2026 Student Registration Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
